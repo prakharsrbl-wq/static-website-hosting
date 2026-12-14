@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Yash | Aspiring Cloud Engineer</title>
+  <meta name="description" content="Portfolio of Yash, a college student building skills in AWS, Docker and DevOps.">
+
+  <!-- Link to the CSS file (all the styling lives there) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== NAVIGATION BAR ===== -->
+  <nav>
+    <div class="in">
+      <span class="logo">Yash<span class="dot">.</span>cloud</span>
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#certs">Certifications</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- ===== HERO (top banner) ===== -->
+  <section class="hero" id="top">
+    <small>ASPIRING CLOUD / DEVOPS ENGINEER</small>
+    <h1>Hi, I'm Yash. I build things on AWS.</h1>
+    <p>College student from India, learning to design, deploy and automate cloud infrastructure. This site is itself a project: a static site served through S3 and CloudFront on AWS.</p>
+    <div class="btns">
+      <a class="btn p" href="#projects">View Projects</a>
+      <a class="btn" href="#contact">Get in touch</a>
+    </div>
+  </section>
+
+  <!-- ===== ABOUT ===== -->
+  <section id="about">
+    <h2>About Me</h2>
+    <div class="card">
+      <p>I'm a college student building a career in cloud computing. I enjoy learning by doing: setting up real infrastructure, breaking it, and fixing it. My current path is Docker, then core AWS (IAM and S3 first), CI/CD, Terraform, and Kubernetes on EKS. I'm looking for a beginner-friendly cloud or DevOps internship where I can contribute and keep learning.</p>
+    </div>
+  </section>
+
+  <!-- ===== SKILLS ===== -->
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AWS (hands-on)</h3>
+        <div class="tags">
+          <span class="tag">EC2</span>
+          <span class="tag">VPC</span>
+          <span class="tag">RDS</span>
+          <span class="tag">Route 53</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Currently learning</h3>
+        <div class="tags">
+          <span class="tag learn">S3</span>
+          <span class="tag learn">IAM</span>
+          <span class="tag learn">CloudFront</span>
+          <span class="tag learn">Docker</span>
+          <span class="tag learn">CI/CD</span>
+          <span class="tag learn">Terraform</span>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Concepts</h3>
+        <div class="tags">
+          <span class="tag">Scalability</span>
+          <span class="tag">High availability</span>
+          <span class="tag">Networking</span>
+          <span class="tag">Cloud security basics</span>
+        </div>
+      </div>
+    </div>
+    <p class="legend">Solid tags = used hands-on. Dashed tags = in progress.</p>
+  </section>
+
+  <!-- ===== PROJECTS ===== -->
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="grid">
+
+      <!-- Featured project (spans full width) -->
+      <div class="card featured wide">
+        <span class="badge">FEATURED</span>
+        <h3>Highly Scalable Website on AWS</h3>
+        <p>A website designed to stay fast and available as traffic grows, with the whole stack managed in AWS.</p>
+        <ul>
+          <li>Custom VPC with public and private subnets across multiple Availability Zones</li>
+          <li>Application Load Balancer distributing traffic to EC2 instances in an Auto Scaling Group</li>
+          <li>RDS database (Multi-AZ) in private subnets</li>
+          <li>S3 and CloudFront for static assets and global caching</li>
+          <li>Route 53 for DNS and health checks</li>
+          <li>CloudWatch alarms driving scale-out and scale-in</li>
+        </ul>
+        <div class="tags">
+          <span class="tag">VPC</span>
+          <span class="tag">ALB</span>
+          <span class="tag">Auto Scaling</span>
+          <span class="tag">EC2</span>
+          <span class="tag">RDS</span>
+          <span class="tag">S3</span>
+          <span class="tag">CloudFront</span>
+          <span class="tag">Route 53</span>
+          <span class="tag">CloudWatch</span>
+        </div>
+
+        <!-- <pre> keeps spaces and line breaks exactly as typed -->
+<pre>User → Route 53 → CloudFront ─┬─► S3 (static assets)
+                              └─► ALB (public subnets)
+                                    └─► EC2 Auto Scaling Group (private subnets, 2+ AZs)
+                                          └─► RDS Multi-AZ (private subnets)</pre>
+
+        <div class="btns">
+          <a class="btn" href="https://github.com/YOUR-USERNAME/scalable-website-aws">GitHub</a>
+          <a class="btn" href="#">Architecture Diagram</a>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Project 2 (add yours)</h3>
+        <p>Short description of what you built, the problem it solved and the AWS services used.</p>
+        <div class="tags"><span class="tag">EC2</span><span class="tag">VPC</span></div>
+        <div class="btns"><a href="https://github.com/YOUR-USERNAME/project-2">GitHub →</a></div>
+      </div>
+
+      <div class="card">
+        <h3>Project 3 (add yours)</h3>
+        <p>For example: static website hosting on S3 as part of your S3 mini project.</p>
+        <div class="tags"><span class="tag">S3</span><span class="tag">IAM</span></div>
+        <div class="btns"><a href="https://github.com/YOUR-USERNAME/project-3">GitHub →</a></div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== CERTIFICATIONS ===== -->
+  <section id="certs">
+    <h2>Certifications</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>AWS Certified Cloud Practitioner</h3>
+        <p>In progress</p>
+      </div>
+      <div class="card">
+        <h3>Microsoft Azure Fundamentals (AZ-900)</h3>
+        <p>In progress</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== CONTACT ===== -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="card contact">
+      <p>Open to cloud and DevOps internships. Feel free to reach out.</p>
+      <a href="mailto:your.email@example.com">your.email@example.com</a>
+      <a href="https://www.linkedin.com/in/YOUR-PROFILE">LinkedIn</a>
+      <a href="https://github.com/YOUR-USERNAME">GitHub</a>
+    </div>
+  </section>
+
+  <!-- ===== FOOTER ===== -->
+  <footer>© <span id="year"></span> Yash. Hosted on AWS.</footer>
+
+  <!-- Link to the JavaScript file (placed last so the page loads first) -->
+  <script src="script.js"></script>
+</body>
+</html>
